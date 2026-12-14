@@ -21,6 +21,3 @@ IT student at **George Mason University** (concentration: AI-Driven Solutions) w
 
 ## 📜 Certifications
 - Azure Fundamentals (AZ-900)
-
-## 📫 Connect
-[LinkedIn badge → linkedin.com/in/muhammadshaaf]
